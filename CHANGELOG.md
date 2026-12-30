@@ -3,6 +3,31 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 2026-12-30
+
+### Changes
+
+---
+
+Packages with breaking changes:
+
+ - There are no breaking changes in this release.
+
+Packages with other changes:
+
+ - [`flutter_google_wallet` - `v0.2.1+1`](#flutter_google_wallet---v0211)
+
+---
+
+#### `flutter_google_wallet` - `v0.2.1+1`
+
+ - **FIX**: regenerate l10n with synchronous message loading.
+
+## 0.2.1+1
+
+ - **FIX**: regenerate l10n with synchronous message loading.
+
+
 ## 2025-12-19
 
 ### Changes

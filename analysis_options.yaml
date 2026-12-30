@@ -5,3 +5,6 @@ include: package:flutter_lints/flutter.yaml
 analyzer:
   exclude:
     - lib/messages.dart
+    - lib/generated/**
+    - lib/l10n/app_localizations*.dart
+

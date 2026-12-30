@@ -18,8 +18,10 @@ class I18nGoogleWallet {
   static I18nGoogleWallet? _current;
 
   static I18nGoogleWallet get current {
-    assert(_current != null,
-        'No instance of I18nGoogleWallet was loaded. Try to initialize the I18nGoogleWallet delegate before accessing I18nGoogleWallet.current.');
+    assert(
+      _current != null,
+      'No instance of I18nGoogleWallet was loaded. Try to initialize the I18nGoogleWallet delegate before accessing I18nGoogleWallet.current.',
+    );
     return _current!;
   }
 
@@ -41,8 +43,10 @@ class I18nGoogleWallet {
 
   static I18nGoogleWallet of(BuildContext context) {
     final instance = I18nGoogleWallet.maybeOf(context);
-    assert(instance != null,
-        'No instance of I18nGoogleWallet present in the widget tree. Did you add I18nGoogleWallet.delegate in localizationsDelegates?');
+    assert(
+      instance != null,
+      'No instance of I18nGoogleWallet present in the widget tree. Did you add I18nGoogleWallet.delegate in localizationsDelegates?',
+    );
     return instance!;
   }
 
@@ -52,12 +56,7 @@ class I18nGoogleWallet {
 
   /// `Ajouter au`
   String get add_to {
-    return Intl.message(
-      'Ajouter au',
-      name: 'add_to',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('Ajouter au', name: 'add_to', desc: '', args: []);
   }
 }
 
